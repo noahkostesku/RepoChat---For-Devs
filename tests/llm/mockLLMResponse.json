@@ -1,0 +1,27 @@
+{
+  "iceBreakers": [
+    "I noticed you're based in San Francisco and have a strong focus on AI ethics. What inspired you to start contributing to open source projects in this area?",
+    "Your bio mentions being passionate about AI ethics and open source. What was the moment that made you realize this was the direction you wanted to take your career?",
+    "I see you have over 2,800 contributions on GitHub! What keeps you motivated to maintain such an active open source presence?"
+  ],
+  "projectDeepDives": [
+    "Your ai-ethics-platform repository has 450 stars and 89 forks. What were the biggest technical challenges you faced while building that comprehensive bias detection tool?",
+    "I'm curious about your dataviz-dashboard project. How did you approach making complex business analytics accessible to stakeholders through real-time visualization?",
+    "Your ml-pipeline-toolkit seems to be solving a real pain point for data scientists. What was the most valuable feedback you received from the community on that project?"
+  ],
+  "technicalInsights": [
+    "I see you work primarily with Python and JavaScript. How do you decide which language to use for different types of projects?",
+    "Your repositories show a mix of machine learning and web development skills. How do you stay current with both Python ML libraries and JavaScript frameworks?",
+    "You have experience with TypeScript, SQL, and R as well. How do you approach learning new technologies when starting a new project?"
+  ],
+  "skillsPractice": [
+    "Given your experience with both technical and ethical aspects of AI, how do you balance innovation with responsible development in your current role?",
+    "Your repositories show strong data visualization skills. What tools or techniques do you find most effective for communicating insights to non-technical audiences?",
+    "I see you're skilled in Python and machine learning. What's your go-to approach when you're debugging a complex ML pipeline?"
+  ],
+  "repositorySummaries": {
+    "ai-ethics-platform": "A comprehensive tool for ethical AI decision making and bias detection. This project helps organizations identify and mitigate bias in their machine learning models, providing both technical solutions and ethical frameworks for responsible AI development.",
+    "dataviz-dashboard": "An interactive dashboard for business analytics with real-time data visualization capabilities. Built with React and modern JavaScript, it transforms complex business data into intuitive, actionable insights for stakeholders.",
+    "ml-pipeline-toolkit": "An end-to-end machine learning pipeline toolkit designed specifically for data scientists. This project automates common ML workflows, from data preprocessing to model deployment, making it easier for teams to build and maintain production-ready ML systems."
+  }
+} 
